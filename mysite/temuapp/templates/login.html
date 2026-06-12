@@ -1,0 +1,29 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta http-equiv='Content-Type' content='text/html; charset=UTF-8' />
+		<title>MessageBoard</title>
+	</head>
+	<body>
+		<div class="content">
+			<h1>ログイン</h1>
+			<div class="form">
+				<form method="post">
+					{% csrf_token %}
+					<input type="text" name="user_id" placeholder="会員ID"><br>
+					<input type="password" name="password" placeholder="パスワード"><br>
+					<input type="submit" value="ログイン">
+				</form>
+			</div>
+	
+			{% if error %}
+			<div class="error">
+				{{ error }}
+			</div>
+			{% endif %}
+	
+			<a href="/temuapp/accountCreate/">会員登録</a>
+		</div>
+	</body>
+</html>

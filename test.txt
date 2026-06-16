@@ -1,0 +1,21 @@
+-- 会員
+INSERT INTO account_user (user_id, password, name, address) VALUES
+('user001', 'pass123', '山田太郎', '東京都渋谷区'),
+('user002', 'pass456', '佐藤花子', '大阪府大阪市');
+
+-- カテゴリ
+INSERT INTO shopping_category (category_id, name) VALUES
+(1, '家電'),
+(2, 'ファッション'),
+(3, '食品');
+
+-- 商品
+INSERT INTO shopping_item (item_id, name, manufacturer, color, price, stock, recommended, category_id) VALUES
+(1, 'テレビ', 'Sony', '黒', 80000, 10, TRUE, 1),
+(2, 'Tシャツ', 'Uniqlo', '白', 1500, 50, FALSE, 2),
+(3, 'チョコレート', 'Meiji', '茶色', 200, 100, TRUE, 3);
+
+
+-- 管理者
+INSERT INTO administrator_admin (admin_id, password) VALUES
+('admin001', 'adminpass');
